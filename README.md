@@ -1,6 +1,6 @@
 ## Hi there, I'm Chisom Uloaku Onyemara
 
-Programme professional, content strategist, and community builder working at the intersection of **gender justice**, **civil society**, and **grassroots development** — based in Port Harcourt, Nigeria.
+Programme professional, content strategist, and community builder working at the intersection of **gender justice**, **civil society**, and **grassroots development** — based in Abuja, Nigeria.
 
 📍 Abuja, F.C.T, Nigeria
 🎓 B.Agric. Agriculture (Animal Science), University of Port Harcourt
